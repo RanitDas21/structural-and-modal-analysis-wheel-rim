@@ -69,3 +69,11 @@ pdflatex Structural_and_Modal_Analysis_Wheel_Rim_Report.tex   # second pass for 
   (final converged mesh: 0.0115 m element size, 116,074 nodes).
 
 See the report's **Modelling Assumptions and Limitations** sections for full details.
+
+## Author
+
+Ranit Das
+
+M.Tech - Solid Mechanics and Design
+
+IIT Kanpur
